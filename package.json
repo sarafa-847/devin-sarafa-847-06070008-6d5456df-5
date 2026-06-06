@@ -1,0 +1,16 @@
+{
+  "name": "user-management-api",
+  "version": "1.0.0",
+  "description": "User management API with refactored shared utilities",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint src/",
+    "test": "node --test src/**/*.test.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  }
+}
